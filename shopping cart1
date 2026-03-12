@@ -1,0 +1,31 @@
+# shopping cart"
+items=["milk","bread","ghee","chocolate","biscuit","peda","curd"]
+price=[27,55,150,15,10,120,27]
+cart=[]
+while True:
+    name=input("Enter the item you want to add in the cart:(enter done when ur done)").lower()
+    if name=="done":
+        break
+    if name in items:
+        pos=items(index(name))
+        price=item(pos)
+        qty=int(input("enter of quantity of item"))
+        cart.append([name,price,qty]) 
+    else:
+        print("items not available")
+    print("****BILL***")
+    total=0
+    for i in cart:
+        name=i[0]
+        price=i[1]
+        qty=i[2]
+        amount=price*qty
+        total=total+amount
+        print(name, "Qty:", qty, "Price:", price, "Amount:", amount)
+        print("total=",total)
+    print("THANKS FOR SHOPPING:)")
+
+
+
+
+
